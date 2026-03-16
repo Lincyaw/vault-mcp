@@ -9,11 +9,12 @@ argument-hint: "[setup|usage|tools]"
 
 A Markdown + YAML frontmatter knowledge store with bidirectional `[[wikilinks]]`, backed by SQLite (FTS5 full-text search + sqlite-vec vector search). Designed for AI agents to maintain an interconnected knowledge base.
 
-Package: [vault-mcp](https://github.com/user/vault-mcp)
+Package: [vault-mcp](https://github.com/lincyaw/vault-mcp)
 
 ## Installation
 
 ```bash
+uvx vault-mcp
 pip install vault-mcp                   # core (keyword search only)
 pip install "vault-mcp[semantic]"       # + embedding-based semantic search
 ```

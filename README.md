@@ -5,6 +5,7 @@ Markdown + SQLite knowledge store with bidirectional `[[wikilinks]]`, exposed as
 ## Installation
 
 ```bash
+uvx vault-mcp                           # run directly without install
 pip install vault-mcp                   # core (keyword search only)
 pip install "vault-mcp[semantic]"       # + embedding-based semantic search
 ```
